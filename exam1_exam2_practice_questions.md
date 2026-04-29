@@ -1,6 +1,8 @@
-# exam3_practice_questions
+﻿# exam1_exam2_practice_questions
 
-Scope rule followed: each question maps to study-guide scope and lecture-slide coverage. Past exams calibrate style/difficulty only.
+Scope rule followed: each question maps to the Exam 1 and Exam 2 portions of `CS439 All Study Guides.pdf` and lecture-slide coverage. This file excludes post-Exam-2 final-only topics so it can be used for earlier cumulative review.
+
+Included scope: OS basics, processes, scheduling, threads, synchronization, memory management, virtual memory, heap management, garbage collection, I/O, disks, local file systems, filesystem reliability, and RAID.
 
 ## Lecture: 01_02_what_is_an_OS_20200826
 ### Study-Guide Topic: OS roles and interfaces
@@ -139,7 +141,7 @@ Scope rule followed: each question maps to study-guide scope and lecture-slide c
    - Source slide section: `08_adv_synch`
 
 ### Study-Guide Topic: Write-ahead logging
-33. Why must a transaction’s log records reach stable storage before in-place updates are considered committed?
+33. Why must a transactionâ€™s log records reach stable storage before in-place updates are considered committed?
    - Source slide section: `08_adv_synch`
 
 ## Lecture: 09_synch_review
@@ -318,113 +320,4 @@ Scope rule followed: each question maps to study-guide scope and lecture-slide c
 74. Why does RAID-5 improve fault tolerance and capacity efficiency but still suffer write amplification effects?
    - Source slide section: `19_fs_reliability`
 
-## Lecture: 20_networks
-### Study-Guide Topic: Layering
-75. Why is network layering useful even though lower-layer unreliability can still affect upper-layer behavior?
-   - Source slide section: `20_networks`
 
-### Study-Guide Topic: UDP vs TCP
-76. What workload characteristics make UDP preferable despite lack of reliability guarantees?
-   - Source slide section: `20_networks`
-
-### Study-Guide Topic: ACK-based reliability
-77. Why do ACKs + retransmission timers provide reliability but limit throughput unless pipelined?
-   - Source slide section: `20_networks`
-
-### Study-Guide Topic: Congestion control
-78. Why does additive increase/multiplicative decrease stabilize shared-network usage better than only additive changes?
-   - Source slide section: `20_networks`
-
-## Lecture: 21_sockets
-### Study-Guide Topic: Sockets abstraction
-79. Why are sockets exposed as file descriptors in Unix-like systems?
-   - Source slide section: `21_sockets`
-
-### Study-Guide Topic: Connection setup
-80. Why does server-side design separate listen descriptor from per-client connected descriptors?
-   - Source slide section: `21_sockets`
-
-### Study-Guide Topic: RPC vs message passing
-81. Why can RPC improve developer productivity but still inherit distributed-failure complexity?
-   - Source slide section: `21_sockets`
-
-## Lecture: 22_parallel_and_distributed_computing
-### Study-Guide Topic: Architecture contrast
-82. Compare tightly coupled parallel systems and loosely coupled distributed systems by shared resources and failure assumptions.
-   - Source slide section: `22_parallel_and_distributed_computing`
-
-### Study-Guide Topic: Event ordering
-83. Why does happened-before provide a safer ordering basis than wall-clock timestamps in distributed systems?
-   - Source slide section: `22_parallel_and_distributed_computing`
-
-### Study-Guide Topic: 2PC blocking
-84. Why can two-phase commit guarantee atomicity yet still block indefinitely after coordinator failure?
-   - Source slide section: `22_parallel_and_distributed_computing`
-
-### Study-Guide Topic: Leader election
-85. What key assumption makes the bully algorithm feasible, and what behavior gives it its name?
-   - Source slide section: `22_parallel_and_distributed_computing`
-
-## Lecture: 23_other_fs
-### Study-Guide Topic: NFS naming and mount
-86. How does mount-based location transparency hide server placement from user paths?
-   - Source slide section: `23_other_fs`
-
-### Study-Guide Topic: NFS statelessness
-87. Why does stateless server design simplify recovery after crashes?
-   - Source slide section: `23_other_fs`
-
-### Study-Guide Topic: Consistency semantics
-88. Why do client caching and polling intervals directly shape observed NFS consistency strength?
-   - Source slide section: `23_other_fs`
-
-### Study-Guide Topic: GFS design fit
-89. Why are GFS large chunks and append-friendly semantics appropriate for data-intensive pipelines?
-   - Source slide section: `23_other_fs`
-
-## Lecture: 24_deadlock
-### Study-Guide Topic: Handling strategies
-90. Why might an OS choose detection/recovery for some resources instead of strict prevention or avoidance?
-   - Source slide section: `24_deadlock`
-
-### Study-Guide Topic: Banker practicality
-91. Why is Banker’s algorithm generally impractical for modern general-purpose OS workload admission?
-   - Source slide section: `24_deadlock`
-
-### Study-Guide Topic: RAG cycles
-92. Why is a cycle in a resource-allocation graph necessary but not always sufficient for deadlock?
-   - Source slide section: `24_deadlock`
-
-### Study-Guide Topic: Recovery options
-93. Compare killing processes versus resource preemption/rollback for deadlock recovery.
-   - Source slide section: `24_deadlock`
-
-## Lecture: 25_security
-### Study-Guide Topic: Design principles
-94. How do fail-safe defaults and complete mediation reduce exploitability of implementation mistakes?
-   - Source slide section: `25_security`
-
-### Study-Guide Topic: Password handling
-95. Why are salted hashes stronger than unsalted hashes even when both use the same hash algorithm?
-   - Source slide section: `25_security`
-
-### Study-Guide Topic: Least privilege
-96. Why does least privilege reduce blast radius even when code contains exploitable bugs?
-   - Source slide section: `25_security`
-
-### Study-Guide Topic: Threat classes
-97. Compare worms and viruses by propagation mechanism and operational impact.
-   - Source slide section: `25_security`
-
-## Lecture: 26_putting_it_all_together
-### Study-Guide Topic: Boot to execution pipeline
-98. Why is boot-time hardware configuration discovery necessary before normal process execution can begin?
-   - Source slide section: `26_putting_it_all_together`
-
-### Study-Guide Topic: Cross-layer read path
-99. Why can optimizing one layer (e.g., aggressive caching) create correctness or fairness pressure in another layer?
-   - Source slide section: `26_putting_it_all_together`
-
-### Study-Guide Topic: OS as unusual program
-100. Why is an OS harder to reason about than ordinary application code even though both are programs?
-   - Source slide section: `26_putting_it_all_together`
